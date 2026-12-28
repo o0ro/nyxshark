@@ -1,0 +1,1 @@
+New: speed test with download, upload and latency in the monitor. Asks first on metered connections.

@@ -1,6 +1,7 @@
 Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 
 * Monitor: Down- und Upload live, Adresse, Gateway, DNS, MTU und Signal
+* Speedtest: Download, Upload und Latenz, gemessen gegen Cloudflare
 * Ping: läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6
 * Scan: findet Geräte im Netz per Ping und TCP
 

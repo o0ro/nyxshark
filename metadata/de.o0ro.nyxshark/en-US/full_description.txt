@@ -1,6 +1,7 @@
 The shark that hunts at night. Network tools for your phone, no root needed.
 
 * Monitor: live download and upload, address, gateway, DNS, MTU and signal
+* Speed test: download, upload and latency, measured against Cloudflare
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
 * Scan: finds devices on the network by ping and TCP
 
