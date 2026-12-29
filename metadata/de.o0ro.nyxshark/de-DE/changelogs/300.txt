@@ -1,0 +1,1 @@
+Neu: aktuelle Bandbreite in der Statusleiste, nur Download oder Down- und Upload. Einschalten im Monitor.

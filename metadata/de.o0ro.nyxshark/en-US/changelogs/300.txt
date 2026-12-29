@@ -1,0 +1,1 @@
+New: current bandwidth in the status bar, download only or download and upload. Turn it on in the monitor.
