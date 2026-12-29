@@ -1,0 +1,1 @@
+Wi-Fi map: load a floor plan, walk around, tap where you are and get a heat map of the signal. The Wi-Fi list is more compact, tap a network for details. Smaller bandwidth notification.

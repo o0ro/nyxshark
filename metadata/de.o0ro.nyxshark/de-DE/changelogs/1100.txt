@@ -1,0 +1,1 @@
+WLAN-Karte: Grundriss laden, herumgehen, antippen, wo du stehst, und eine Heatmap der Signalstärke bekommen. Die WLAN-Liste ist kompakter, Details gibt es per Antippen. Kleinere Benachrichtigung zur Bandbreite.
