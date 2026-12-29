@@ -3,6 +3,7 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Monitor: live download and upload, address, gateway, DNS, MTU and signal
 * Status bar: current bandwidth in every app, download only or both
 * Speed test: download, upload and latency, measured against Cloudflare
+* Packets: records the phone's own traffic through a local VPN, with app names, filters, details and pcap export
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
 * Trace: the routers on the way to a target
 * DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC

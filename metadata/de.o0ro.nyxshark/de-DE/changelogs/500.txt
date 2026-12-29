@@ -1,0 +1,1 @@
+Neu: Paketmitschnitt ohne Root, mit App-Namen, Filter, Paketdetails und PCAP-Export für Wireshark. Ping, Trace, Scan und DNS liegen jetzt unter Werkzeuge.

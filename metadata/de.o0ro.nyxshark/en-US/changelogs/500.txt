@@ -1,0 +1,1 @@
+New: packet capture without root, with app names, filters, packet details and pcap export for Wireshark. Ping, Trace, Scan and DNS are now under Tools.
