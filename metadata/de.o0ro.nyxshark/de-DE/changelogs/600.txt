@@ -1,0 +1,1 @@
+Paketmitschnitt: erkennt ein anderes aktives VPN, erklärt, was zu tun ist, und zeigt keine irreführende Fehlermeldung mehr.

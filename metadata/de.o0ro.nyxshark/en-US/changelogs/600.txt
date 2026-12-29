@@ -1,0 +1,1 @@
+Packet capture: notices when another VPN is active, explains what to do, and no longer shows a misleading error.
