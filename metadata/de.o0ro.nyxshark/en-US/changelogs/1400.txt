@@ -1,0 +1,1 @@
+Clearer layout: the tools tab opens with an overview instead of a second row of tabs, with smaller buttons and fields. New logo.

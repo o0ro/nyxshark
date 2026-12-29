@@ -1,0 +1,1 @@
+Übersichtlicher: Der Werkzeuge-Tab beginnt mit einer Übersicht statt einer zweiten Tab-Leiste, Knöpfe und Eingabefelder sind kleiner. Neues Logo.
