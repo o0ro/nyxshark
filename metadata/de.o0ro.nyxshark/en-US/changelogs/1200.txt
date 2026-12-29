@@ -1,0 +1,1 @@
+Wi-Fi map redesigned: dark blueprint, thermal colours with contour lines, live signal, key figures, scale in metres, and layers for access points and data rate.

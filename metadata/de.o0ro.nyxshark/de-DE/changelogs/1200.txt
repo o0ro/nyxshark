@@ -1,0 +1,1 @@
+WLAN-Karte neu gestaltet: dunkle Blaupause, Thermalfarben mit Höhenlinien, Live-Signal, Kennzahlen, Maßstab in Metern und Ebenen für Access Points und Datenrate.
