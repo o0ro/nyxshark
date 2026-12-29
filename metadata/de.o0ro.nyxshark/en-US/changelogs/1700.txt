@@ -1,0 +1,5 @@
+Four new tools:
+* TLS check: certificate chain, expiry and TLS versions, also for many servers at once
+* HTTP check: status, redirects, headers and where the time goes
+* Wake-on-LAN: save and wake computers; the MAC address is found automatically if possible
+* Subnet calculator: IPv4 and IPv6, with splitting

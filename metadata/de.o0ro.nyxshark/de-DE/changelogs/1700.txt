@@ -1,0 +1,5 @@
+Vier neue Werkzeuge:
+* TLS-Prüfer: Zertifikatskette, Ablaufdatum und TLS-Versionen, auch für viele Server auf einmal
+* HTTP-Prüfer: Status, Weiterleitungen, Header und wo die Zeit bleibt
+* Wake-on-LAN: Rechner speichern und wecken; die MAC-Adresse wird wenn möglich automatisch gefunden
+* Subnetz-Rechner: IPv4 und IPv6, mit Aufteilung

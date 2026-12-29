@@ -7,6 +7,9 @@ Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 * Ping: läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6
 * Trace: die Router auf dem Weg zum Ziel
 * DNS: Einträge, Zonentransfer, gängige Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC
+* TLS- und HTTP-Prüfer: Zertifikate, Ablaufdatum, TLS-Versionen, Weiterleitungen, Header und Antwortzeiten
+* Wake-on-LAN: weckt Rechner im lokalen Netz
+* Subnetz-Rechner: für IPv4 und IPv6
 * Scan: findet Geräte im Netz per Ping und TCP
 
 Keine Werbung, kein Tracking. Ab Android 13.
