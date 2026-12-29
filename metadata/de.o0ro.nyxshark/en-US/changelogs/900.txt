@@ -1,0 +1,1 @@
+Wi-Fi scanner: all networks with channel, signal, encryption and manufacturer, plus a chart of the channels and which one is least busy.

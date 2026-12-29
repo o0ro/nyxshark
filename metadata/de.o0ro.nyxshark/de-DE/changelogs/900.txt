@@ -1,0 +1,1 @@
+WLAN-Scanner: alle Netze mit Kanal, Signal, Verschlüsselung und Hersteller, dazu die Kanalbelegung als Bild und welcher Kanal am freiesten ist.
