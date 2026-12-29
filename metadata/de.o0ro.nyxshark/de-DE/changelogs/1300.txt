@@ -1,0 +1,1 @@
+Die Bandbreitenanzeige pausiert bei ausgeschaltetem Display vollständig und lässt keinen alten Wert mehr auf Sperrbildschirm oder Always-on-Display stehen.
