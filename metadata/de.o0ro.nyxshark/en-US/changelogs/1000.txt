@@ -1,0 +1,1 @@
+Mobile radio: shows the 4G and 5G cells in use with band, frequency, signal over time and cell ID, plus the neighbouring cells.

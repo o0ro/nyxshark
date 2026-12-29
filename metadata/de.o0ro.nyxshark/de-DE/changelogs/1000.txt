@@ -1,0 +1,1 @@
+Mobilfunk: zeigt die genutzten 4G- und 5G-Zellen mit Band, Frequenz, Signalverlauf und Zellen-ID, dazu die Nachbarzellen.
