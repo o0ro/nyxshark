@@ -1,0 +1,1 @@
+Portscanner: findet offene TCP-Ports und erkennt die Dienste dahinter, samt TLS-Zertifikat. Tippe im Scan auf ein Gerät, um ihn zu starten.
