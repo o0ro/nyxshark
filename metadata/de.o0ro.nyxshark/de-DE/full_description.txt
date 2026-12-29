@@ -4,6 +4,8 @@ Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 * Statusleiste: aktuelle Bandbreite in jeder App, nur Download oder beides
 * Speedtest: Download, Upload und Latenz, gemessen gegen Cloudflare
 * Ping: läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6
+* Trace: die Router auf dem Weg zum Ziel
+* DNS: Einträge, Zonentransfer, gängige Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC
 * Scan: findet Geräte im Netz per Ping und TCP
 
 Keine Werbung, kein Tracking. Ab Android 13.

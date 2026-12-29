@@ -4,6 +4,8 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Status bar: current bandwidth in every app, download only or both
 * Speed test: download, upload and latency, measured against Cloudflare
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
+* Trace: the routers on the way to a target
+* DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC
 * Scan: finds devices on the network by ping and TCP
 
 No ads, no tracking. Needs Android 13 or newer.

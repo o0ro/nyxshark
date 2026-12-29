@@ -1,0 +1,1 @@
+Neu: Traceroute und DNS-Recon mit Einträgen, Zonentransfer, Subdomains und Hinweisen zu SPF, DMARC, CAA und DNSSEC.
