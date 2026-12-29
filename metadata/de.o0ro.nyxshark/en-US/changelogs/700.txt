@@ -1,0 +1,1 @@
+Bandwidth in the status bar: shown as a live update chip at the top on Android 16 and newer, and no longer hidden along with silent notifications.

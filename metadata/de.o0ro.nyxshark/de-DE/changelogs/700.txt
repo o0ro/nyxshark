@@ -1,0 +1,1 @@
+Bandbreite in der Statusleiste: steht ab Android 16 als Live-Update oben in der Leiste und wird nicht mehr mit den lautlosen Benachrichtigungen ausgeblendet.
