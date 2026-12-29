@@ -1,0 +1,4 @@
+New tool: gateway finder
+* finds the default gateway and further routers in the network, through routes, IPv6, UPnP and NAT-PMP
+* shows response time, name, manufacturer and external address where known
+* warns about double NAT

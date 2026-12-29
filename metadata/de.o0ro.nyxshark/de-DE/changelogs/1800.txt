@@ -1,0 +1,4 @@
+Neues Werkzeug: Gateway-Finder
+* findet das Standard-Gateway und weitere Router im Netz, über Routen, IPv6, UPnP und NAT-PMP
+* zeigt Antwortzeit, Name, Hersteller und externe Adresse, soweit bekannt
+* warnt vor doppeltem NAT
