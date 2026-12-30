@@ -5,6 +5,8 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Speed test: download, upload and latency, measured against Cloudflare
 * Packets: records the phone's own traffic through a local VPN, with app names, filters, details and pcap export
 * Connections and apps: read whole connections, see which app talks to whom, limit the capture and take notes
+* Connection explained: a connection as a sequence diagram, from the DNS question to encryption and the route
+* Network layout: access point, switches and which device is on which port, by SNMP or from the FRITZ!Box
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
 * Trace: the routers on the way to a target
 * DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC; on request, domain information and subdomains from certificates

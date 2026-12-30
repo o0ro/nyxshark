@@ -1,0 +1,4 @@
+* Neu: „Verbindung erklärt“ zeigt einen Aufruf (HTTPS, HTTP, SSH, DNS, TCP) als Sequenzdiagramm: wer wen fragt und ab wann verschlüsselt ist
+* Auch aufgezeichnete Verbindungen lassen sich so ansehen
+* Neu: „Netzaufbau“ zeigt Access Point, Router und Switches
+* Welches Gerät an welchem Port hängt, per SNMP oder über die FRITZ!Box

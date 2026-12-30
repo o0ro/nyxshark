@@ -1,0 +1,4 @@
+* New: “Connection explained” shows a connection (HTTPS, HTTP, SSH, DNS, TCP) as a sequence diagram: who asks whom, and when encryption starts
+* Recorded connections can be viewed in the same way
+* New: “Network layout” shows access point, router and switches
+* Which device is on which port, by SNMP or from the FRITZ!Box
