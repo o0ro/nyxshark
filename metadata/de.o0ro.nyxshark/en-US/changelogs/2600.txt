@@ -1,0 +1,4 @@
+* Devices in the network: devices in other networks that the router tells about have a section of their own, with IP and protocols
+* Devices that announce nothing are tried on 30 common ports
+* Connection explained: key facts right below every step, time bar, certificate check, layers of the packet
+* Follow redirects with one tap

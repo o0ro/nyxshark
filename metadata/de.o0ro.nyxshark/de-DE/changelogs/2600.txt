@@ -1,0 +1,4 @@
+* Geräte im Netz: Geräte aus anderen Netzen, die der Router weitermeldet, stehen mit eigener IP und Protokollen in einem eigenen Abschnitt
+* Geräte, die nichts ankündigen, werden auf 30 übliche Ports geprüft
+* Verbindung erklärt: wichtige Fakten direkt unter jedem Schritt, Zeitbalken, Prüfung des Zertifikats, Schichten des Pakets
+* Weiterleitungen mit einem Tipp folgen
