@@ -6,8 +6,11 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Packets: records the phone's own traffic through a local VPN, with app names, filters, details and pcap export
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
 * Trace: the routers on the way to a target
-* DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC
-* TLS and HTTP check: certificates, expiry, TLS versions, redirects, headers and response times
+* DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC; on request, domain information and subdomains from certificates
+* TLS and HTTP check: certificates, expiry, TLS versions, redirects, headers, response times, security grade and technology of the site
+* Vulnerabilities: on request, hints from the NVD about recognized versions
+* Scan profiles: several checks with one tap, for a website, domain or device
+* Reports: share results or save them as Markdown, HTML or JSON
 * Wake-on-LAN: wakes computers in the local network
 * Subnet calculator: for IPv4 and IPv6
 * Scan: finds devices on the network by ping and TCP

@@ -1,0 +1,5 @@
+* Neu: Scan-Profile, mehrere Prüfungen mit einem Tipp
+* HTTP-Prüfer: Sicherheitsnote und Technik der Seite
+* DNS: auf Wunsch Domain-Info und Subdomains aus Zertifikaten (crt.sh)
+* Auf Wunsch bekannte Schwachstellen erkannter Versionen (NVD)
+* Ergebnisse teilen oder als Markdown, HTML oder JSON speichern

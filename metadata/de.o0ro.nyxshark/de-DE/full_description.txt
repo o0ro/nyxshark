@@ -6,8 +6,11 @@ Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 * Pakete: zeichnet den Verkehr des Handys über ein lokales VPN auf, mit App-Namen, Filter, Details und PCAP-Export
 * Ping: läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6
 * Trace: die Router auf dem Weg zum Ziel
-* DNS: Einträge, Zonentransfer, gängige Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC
-* TLS- und HTTP-Prüfer: Zertifikate, Ablaufdatum, TLS-Versionen, Weiterleitungen, Header und Antwortzeiten
+* DNS: Einträge, Zonentransfer, gängige Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC; auf Wunsch Domain-Info und Subdomains aus Zertifikaten
+* TLS- und HTTP-Prüfer: Zertifikate, Ablaufdatum, TLS-Versionen, Weiterleitungen, Header, Antwortzeiten, Sicherheitsnote und Technik der Seite
+* Schwachstellen: auf Wunsch Hinweise aus der NVD zu erkannten Versionen
+* Scan-Profile: mehrere Prüfungen mit einem Tipp, für Webseite, Domain oder Gerät
+* Berichte: Ergebnisse teilen oder als Markdown, HTML oder JSON speichern
 * Wake-on-LAN: weckt Rechner im lokalen Netz
 * Subnetz-Rechner: für IPv4 und IPv6
 * Scan: findet Geräte im Netz per Ping und TCP

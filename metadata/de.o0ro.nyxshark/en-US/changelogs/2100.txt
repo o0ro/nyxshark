@@ -1,0 +1,5 @@
+* New: scan profiles, several checks with one tap
+* HTTP check: security grade and the technology of the site
+* DNS: on request, domain information and subdomains from certificates (crt.sh)
+* On request, known vulnerabilities of recognized versions (NVD)
+* Share results or save them as Markdown, HTML or JSON
