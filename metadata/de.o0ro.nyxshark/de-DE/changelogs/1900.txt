@@ -1,0 +1,4 @@
+Port-Scan im lokalen Netz viel schneller
+* prüft bis zu 1000 Ports gleichzeitig
+* passt das Tempo an, damit schwache Geräte mitkommen
+* fragt nach, wenn einzelne Ports stumm bleiben, und übersieht so weniger

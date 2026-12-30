@@ -1,0 +1,4 @@
+Much faster port scan in the local network
+* checks up to 1000 ports at once
+* adapts its speed so that weak devices can keep up
+* asks again if single ports stay silent, and so misses fewer
