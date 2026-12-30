@@ -1,0 +1,5 @@
+* DNS-Analyse: gefundene Subdomains und ihre IPs direkt weiter prüfen (Ports, Ping, Traceroute, TLS, HTTP)
+* Neue Ansicht „Adressen“: jede IP einmal, mit allen Subdomains darauf
+* Behoben: Geräte aus anderen Netzen wurden dem Gateway zugeschrieben, wenn der Router mDNS weiterreicht
+* UniFi-Geräte werden direkt nach Name und MAC-Adresse gefragt
+* Matter-Geräte zeigen keine Zufallsnummern mehr als Namen

@@ -1,0 +1,5 @@
+* DNS analysis: check subdomains and their IPs further right away (ports, ping, traceroute, TLS, HTTP)
+* New view “Addresses”: each IP once, with all subdomains on it
+* Fixed: devices from other networks were taken for the gateway if the router passes on mDNS
+* UniFi devices are asked directly for name and MAC address
+* Matter devices no longer show random numbers as names
