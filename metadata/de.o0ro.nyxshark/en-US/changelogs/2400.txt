@@ -1,0 +1,5 @@
+* Start page: status at a glance, connection quality, Wi-Fi details and history
+* Tools tidied up in four groups; scan and device finder are now one, the gateway finder is part of the network layout
+* More exact Wi-Fi map: draw walls and access points, tap the scale, measure exactly, move points
+* New layers: second access point and interference margin
+* Adjust the look of the map and save it as a view

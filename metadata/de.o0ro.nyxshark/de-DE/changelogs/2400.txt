@@ -1,0 +1,5 @@
+* Startseite: Status auf einen Blick, Qualität der Verbindung, WLAN-Details und Verlauf
+* Werkzeuge aufgeräumt: vier Gruppen; Scan und Gerätesuche sind jetzt eins, der Gateway-Finder steckt im Netzaufbau
+* WLAN-Karte genauer: Wände und Access Points einzeichnen, Maßstab antippen, genau messen, Punkte verschieben
+* Neue Ebenen: zweiter Access Point und Störabstand
+* Anzeige der Karte anpassen und als Ansicht speichern

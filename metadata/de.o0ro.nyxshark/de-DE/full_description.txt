@@ -1,12 +1,12 @@
 Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 
-* Monitor: Down- und Upload live, Adresse, Gateway, DNS, MTU und Signal
+* Monitor: Status auf einen Blick, Down- und Upload live, Qualität der Verbindung, WLAN-Details und Verlauf der Verbindungswechsel
 * Statusleiste: aktuelle Bandbreite in jeder App, nur Download oder beides
 * Speedtest: Download, Upload und Latenz, gemessen gegen Cloudflare
 * Pakete: zeichnet den Verkehr des Handys über ein lokales VPN auf, mit App-Namen, Filter, Details und PCAP-Export
 * Verbindungen und Apps: ganze Verbindungen lesen, sehen, welche App mit wem spricht, den Mitschnitt eingrenzen und Notizen machen
 * Verbindung erklärt: ein Aufruf als Sequenzdiagramm, von der DNS-Frage über die Verschlüsselung bis zur Route
-* Netzaufbau: Access Point, Switches und welches Gerät an welchem Port hängt, per SNMP oder über die FRITZ!Box
+* Netzaufbau: Gateways und weitere Router, Access Point, Switches und welches Gerät an welchem Port hängt, per SNMP oder über die FRITZ!Box
 * Ping: läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6
 * Trace: die Router auf dem Weg zum Ziel
 * DNS: Einträge, Zonentransfer, gängige Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC; auf Wunsch Domain-Info und Subdomains aus Zertifikaten
@@ -18,9 +18,8 @@ Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 * Decoder: Base64, URL, Hex und JWT, ganz offline
 * Wake-on-LAN: weckt Rechner im lokalen Netz
 * Subnetz-Rechner: für IPv4 und IPv6
-* Scan: findet Geräte im Netz per Ping und TCP
-* Geräte und Dienste: Name, Modell und Dienste aller Geräte, per mDNS und UPnP
+* Geräte im Netz: findet sie per Ping, TCP, mDNS und UPnP, mit Name, Modell und Diensten
 * Port-Scan: offene TCP- und UDP-Ports und die Dienste dahinter, mit Vergleich zum letzten Scan
-* Gateway-Finder: findet das Standard-Gateway und weitere Router im Netz
+* Funk: WLAN-Scan, Kanäle, Mobilfunkzellen und eine Karte der WLAN-Abdeckung mit Wänden, Access Points und eigenen Ansichten
 
 Keine Werbung, kein Tracking. Ab Android 13.

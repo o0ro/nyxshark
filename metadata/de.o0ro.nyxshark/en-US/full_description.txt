@@ -1,12 +1,12 @@
 The shark that hunts at night. Network tools for your phone, no root needed.
 
-* Monitor: live download and upload, address, gateway, DNS, MTU and signal
+* Monitor: status at a glance, live download and upload, connection quality, Wi-Fi details and a history of connection changes
 * Status bar: current bandwidth in every app, download only or both
 * Speed test: download, upload and latency, measured against Cloudflare
 * Packets: records the phone's own traffic through a local VPN, with app names, filters, details and pcap export
 * Connections and apps: read whole connections, see which app talks to whom, limit the capture and take notes
 * Connection explained: a connection as a sequence diagram, from the DNS question to encryption and the route
-* Network layout: access point, switches and which device is on which port, by SNMP or from the FRITZ!Box
+* Network layout: gateways and further routers, access point, switches and which device is on which port, by SNMP or from the FRITZ!Box
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
 * Trace: the routers on the way to a target
 * DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC; on request, domain information and subdomains from certificates
@@ -18,9 +18,8 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Decoder: Base64, URL, hex and JWT, all offline
 * Wake-on-LAN: wakes computers in the local network
 * Subnet calculator: for IPv4 and IPv6
-* Scan: finds devices on the network by ping and TCP
-* Devices and services: name, model and services of all devices, by mDNS and UPnP
+* Devices in the network: finds them by ping, TCP, mDNS and UPnP, with name, model and services
 * Port scan: open TCP and UDP ports and the services behind them, compared with the last scan
-* Gateway finder: finds the default gateway and further routers in the network
+* Radio: Wi-Fi scan, channels, mobile cells and a map of the Wi-Fi coverage with walls, access points and your own views
 
 No ads, no tracking. Needs Android 13 or newer.
