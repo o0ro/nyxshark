@@ -1,0 +1,4 @@
+* New tool “Devices and services”: name, model, maker and services of all devices in the network, by mDNS and UPnP
+* Profile: tap a device in the network scan
+* Port scan now also for UDP
+* Network and port scan show what has changed since the last time

@@ -1,0 +1,4 @@
+* Neues Werkzeug „Geräte und Dienste“: Name, Modell, Hersteller und Dienste aller Geräte im Netz, per mDNS und UPnP
+* Steckbrief: im Netzwerk-Scan ein Gerät antippen
+* Port-Scan jetzt auch für UDP
+* Netzwerk- und Port-Scan zeigen, was sich seit dem letzten Mal geändert hat

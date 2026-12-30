@@ -11,6 +11,8 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Wake-on-LAN: wakes computers in the local network
 * Subnet calculator: for IPv4 and IPv6
 * Scan: finds devices on the network by ping and TCP
+* Devices and services: name, model and services of all devices, by mDNS and UPnP
+* Port scan: open TCP and UDP ports and the services behind them, compared with the last scan
 * Gateway finder: finds the default gateway and further routers in the network
 
 No ads, no tracking. Needs Android 13 or newer.
