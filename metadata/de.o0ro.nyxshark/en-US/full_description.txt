@@ -4,6 +4,7 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Status bar: current bandwidth in every app, download only or both
 * Speed test: download, upload and latency, measured against Cloudflare
 * Packets: records the phone's own traffic through a local VPN, with app names, filters, details and pcap export
+* Connections and apps: read whole connections, see which app talks to whom, limit the capture and take notes
 * Ping: runs until you stop it, with loss, jitter and history, for IPv4 and IPv6
 * Trace: the routers on the way to a target
 * DNS: records, zone transfer, common subdomains, and hints on SPF, DMARC, CAA and DNSSEC; on request, domain information and subdomains from certificates
@@ -11,6 +12,8 @@ The shark that hunts at night. Network tools for your phone, no root needed.
 * Vulnerabilities: on request, hints from the NVD about recognized versions
 * Scan profiles: several checks with one tap, for a website, domain or device
 * Reports: share results or save them as Markdown, HTML or JSON
+* Requests: send, repeat and compare your own HTTP requests
+* Decoder: Base64, URL, hex and JWT, all offline
 * Wake-on-LAN: wakes computers in the local network
 * Subnet calculator: for IPv4 and IPv6
 * Scan: finds devices on the network by ping and TCP

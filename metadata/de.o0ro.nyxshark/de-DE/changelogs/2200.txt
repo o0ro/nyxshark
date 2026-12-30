@@ -1,0 +1,6 @@
+* Pakete: ganze Verbindungen als Text oder Hex lesen
+* Pakete: Übersicht, welche App mit welchen Servern spricht
+* Mitschnitt auf Apps und Server eingrenzen
+* Pakete markieren und mit Notizen versehen
+* Neu: eigene HTTP-Anfragen senden, wiederholen und Antworten vergleichen
+* Neu: Decoder für Base64, URL, Hex und JWT, ganz offline

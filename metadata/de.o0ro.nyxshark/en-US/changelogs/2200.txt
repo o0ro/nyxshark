@@ -1,0 +1,6 @@
+* Packets: read whole connections as text or hex
+* Packets: overview of which app talks to which servers
+* Limit the capture to certain apps and servers
+* Mark packets and add notes
+* New: send and repeat your own HTTP requests and compare the answers
+* New: decoder for Base64, URL, hex and JWT, all offline
