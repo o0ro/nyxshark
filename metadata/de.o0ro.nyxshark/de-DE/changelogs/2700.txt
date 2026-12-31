@@ -1,0 +1,5 @@
+* Karte: Beim Rundgang entstehen die Messpunkte beim Gehen von selbst
+* Neu: iperf als Client und Server, für iperf2 und iperf3
+* WLAN: doppelte Netze ausblenden, Signalstärke mit geschätzter Entfernung
+* Speedtest: sieben weitere Server zur Auswahl
+* Verbindung erklärt: Begriffe wie HTTP/1.1, GET oder 301 werden erklärt

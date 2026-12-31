@@ -1,0 +1,5 @@
+* Map: on a walk, the measuring points appear by themselves
+* New: iperf as client and server, for iperf2 and iperf3
+* Wi-Fi: group networks with the same name, signal strength with estimated distance
+* Speed test: seven more servers to choose from
+* Connection explained: terms such as HTTP/1.1, GET or 301 are explained
