@@ -1,0 +1,1 @@
+* Neu: Standard-Logins — prüft, ob die Weboberfläche eines Geräts noch ein übliches Werks-Passwort akzeptiert, für deine eigenen Geräte

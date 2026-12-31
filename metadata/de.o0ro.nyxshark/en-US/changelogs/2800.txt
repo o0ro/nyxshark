@@ -1,0 +1,1 @@
+* New: Default logins — checks whether a device's web interface still accepts a common factory password, for your own devices
