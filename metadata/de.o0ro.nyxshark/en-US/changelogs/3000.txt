@@ -1,0 +1,6 @@
+* Port scan: recognises programs and their version, also for SMB, RDP, databases and DNS
+* New: DNS comparison, your DNS against four public ones, also encrypted
+* New: MTU test, the largest packet that gets through in one piece
+* Speed test: earlier results with averages per network and by time of day
+* Wi-Fi: advice on the best channel
+* Packets: open pcap and pcapng files

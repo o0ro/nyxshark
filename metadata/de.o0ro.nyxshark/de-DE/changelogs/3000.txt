@@ -1,0 +1,6 @@
+* Portscan: erkennt Programme und ihre Version, auch bei SMB, RDP, Datenbanken und DNS
+* Neu: DNS-Vergleich, dein DNS gegen vier öffentliche, auch verschlüsselt
+* Neu: MTU-Test, das größte Paket, das ungeteilt durchkommt
+* Speedtest: frühere Ergebnisse mit Durchschnitt je Netz und nach Tageszeit
+* WLAN: Empfehlung für den besten Kanal
+* Pakete: pcap- und pcapng-Dateien öffnen
