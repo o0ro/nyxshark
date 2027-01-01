@@ -7,6 +7,10 @@ Der Hai, der in der Nacht jagt. Netzwerk-Werkzeuge fürs Handy, ohne Root.
 * Verbindungen und Apps: ganze Verbindungen lesen, sehen, welche App mit wem spricht, den Mitschnitt eingrenzen und Notizen machen
 * Verbindung erklärt: ein Aufruf als Sequenzdiagramm, von der DNS-Frage über die Verschlüsselung bis zur Route
 * Netzaufbau: Gateways und weitere Router, Access Point, Switches und welches Gerät an welchem Port hängt, per SNMP oder über die FRITZ!Box
+* Was ist kaputt?: prüft WLAN, Router, DNS und Internet und nennt den wahrscheinlichen Schuldigen
+* Internetanschluss: öffentliche Adresse, NAT, CGNAT und Erreichbarkeit
+* FRITZ!Box: liest Leitungswerte, Auslastung, Portfreigaben, WLAN und Ereignisse
+* Roaming-Test, MTU-Test, DNS-Vergleich, iperf, MQTT-Client und Sicherung
 * Ping: läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6
 * Trace: die Router auf dem Weg zum Ziel
 * DNS: Einträge, Zonentransfer, gängige Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC; auf Wunsch Domain-Info und Subdomains aus Zertifikaten

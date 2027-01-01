@@ -1,0 +1,5 @@
+* Neu: FRITZ!Box auslesen: Internetzustand, DSL-Werte, Auslastung, Portfreigaben, WLAN und Ereignisse, mit Hinweisen auf Auffälliges
+* Internetanschluss: nennt den Grund, wenn etwas unbekannt ist, und was hilft
+* Internetanschluss: erkennt einen zweiten Router und fragt auch ihn
+* Internetanschluss: sagt, warum es kein IPv6 gibt
+* Öffentliche Adressen lassen sich für Screenshots verdecken

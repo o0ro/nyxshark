@@ -1,0 +1,5 @@
+* New: read the FRITZ!Box: internet state, DSL values, load, port forwardings, Wi-Fi and events, with hints on what is conspicuous
+* Internet connection: names the reason if something is unknown, and what helps
+* Internet connection: recognizes a second router and asks it too
+* Internet connection: says why there is no IPv6
+* Public addresses can be covered for screenshots
