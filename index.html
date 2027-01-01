@@ -1,9 +1,117 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NyxShark</title>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NyxShark: Netzwerk-Werkzeuge für Android</title>
+<meta name="description" content="Netzwerk-Werkzeuge für Android, ohne Root: Bandbreite, Paketmitschnitt, Netzwerk- und Port-Scan, DNS, TLS, FRITZ!Box und WLAN-Karte.">
+<meta property="og:title" content="NyxShark">
+<meta property="og:description" content="Netzwerk-Werkzeuge für Android, ohne Root.">
+<meta property="og:image" content="https://o0ro.github.io/nyxshark/banner.png">
+<meta name="theme-color" content="#070d18">
 <link rel="icon" href="icon.png">
-<style>body{background:#070d18;color:#e9eef7;font:17px/1.5 system-ui,sans-serif;max-width:36rem;margin:0 auto;padding:2rem 1rem}img{border-radius:24px}a{color:#8dbbf5}code{display:block;background:#0e1626;padding:1rem;border-radius:12px;overflow-wrap:anywhere}.b{display:inline-block;background:#8dbbf5;color:#070d18;padding:.6rem 1.2rem;border-radius:99px;text-decoration:none;font-weight:600}</style></head>
-<body><h1 style="margin:0 0 1rem"><img src="banner.png" alt="NyxShark" style="width:100%;display:block"></h1>
-<p>Netzwerk-Werkzeuge für Android, ohne Root: Bandbreitenmonitor, Paketmitschnitt, Netzwerk- und Port-Scan, Ping, Traceroute, DNS-Analyse, WLAN-Karte und Mobilfunk. Ab Android 13.</p>
-<h2>Installieren</h2><p>Diesen Link auf dem Handy mit installiertem <a href="https://f-droid.org/">F-Droid</a> öffnen:</p>
-<p><a class="b" href="fdroidrepos://o0ro.github.io/nyxshark/repo?fingerprint=ED0B16DA272F921FDFA7CDE15FA0DA5AB52B9AA7886F794B0E7E133E3FD49D2F">In F-Droid hinzufügen</a></p>
-<p>Oder die Adresse in F-Droid unter Einstellungen → Paketquellen eintragen:</p><code>https://o0ro.github.io/nyxshark/repo?fingerprint=ED0B16DA272F921FDFA7CDE15FA0DA5AB52B9AA7886F794B0E7E133E3FD49D2F</code></body></html>
+<style>
+/* Night sky, waterline, deep sea: the banner opens into the whole width, everything else lies below it. Colours are those of the app. */
+:root {
+  color-scheme: dark;
+  --night: #070d18; --deep: #0e1626; --grid: #243146; --moon: #e9eef7; --mist: #a3b0c6; --blue: #8dbbf5; --tab: #1d3454; --line: #6485b0;
+  --text: Roboto, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Roboto Mono", "Droid Sans Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+body { margin: 0; background: var(--night); color: var(--moon); font: 1.0625rem/1.55 var(--text); padding-bottom: 5.5rem; }
+a { color: var(--blue); }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+.wrap, main > section { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem; }
+
+.sea { background: linear-gradient(var(--night) 41.4%, var(--line) 41.4%, var(--line) 41.9%, #0e2441 41.9%, #0e213c 50%, #0b192e 70%, var(--night)); }
+.sea img { display: block; width: min(100%, 64rem); height: auto; margin: 0 auto; }
+@media (min-width: 64rem) { .sea img { -webkit-mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); } }
+
+h1, h2, h3 { text-wrap: balance; line-height: 1.15; font-weight: 600; }
+h1 { font-size: clamp(2rem, 6vw, 3.25rem); letter-spacing: -.02em; margin: 0 0 1rem; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); letter-spacing: -.015em; margin: 0 0 .5rem; }
+h3 { font-size: 1.3rem; color: var(--blue); margin: 3rem 0 0; }
+.lead { font-size: 1.2rem; max-width: 42rem; margin: 0; color: var(--mist); }
+.intro { max-width: 42rem; margin: 0; color: var(--mist); }
+
+.start { display: grid; gap: 2.5rem; padding-top: 2rem; padding-bottom: 1rem; }
+.install { background: var(--deep); border-radius: 20px; padding: 1.5rem; display: grid; gap: 1.5rem; align-items: center; }
+.install h2 { font-size: 1.3rem; letter-spacing: 0; }
+.install p { margin: 0 0 1rem; }
+.button { display: inline-block; background: var(--blue); color: var(--night); font-weight: 600; padding: .75rem 1.4rem; border-radius: 12px; text-decoration: none; }
+.button:hover { background: #a9ccf8; }
+code { display: block; font: .85rem/1.5 var(--mono); color: var(--mist); overflow-wrap: anywhere; }
+.qr { display: none; }
+.qr img { display: block; width: 11rem; height: 11rem; border-radius: 10px; image-rendering: pixelated; }
+.qr figcaption { max-width: 11rem; }
+@media (min-width: 48rem) { .install { grid-template-columns: 1fr auto; padding: 2rem; } .qr { display: block; } }
+
+main > section { padding-top: 5rem; }
+figure { margin: 0; }
+figcaption { color: var(--mist); font-size: .875rem; line-height: 1.4; padding-top: .6rem; }
+.shots { display: flex; gap: 1.25rem; overflow-x: auto; margin: 1.5rem -1.25rem; padding: 0 1.25rem 1rem; scroll-snap-type: x proximity; scroll-padding-left: 1.25rem; scrollbar-color: var(--grid) transparent; }
+.shots figure { flex: 0 0 13.5rem; scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--grid); }
+
+dl { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.5rem 2.25rem; margin: 0; }
+@media (min-width: 48rem) { .single { display: grid; grid-template-columns: 13.5rem 1fr; gap: 2.5rem; align-items: center; margin-top: 1.5rem; } .single .shots { margin: 0; padding: 0; } }
+dt { font-weight: 600; }
+dt small { font: 600 .75rem var(--text); color: var(--night); background: var(--blue); border-radius: 6px; padding: .1rem .4rem; margin-left: .35rem; }
+dd { margin: .2rem 0 0; color: var(--mist); }
+.rights { margin: 2rem 0 0; padding: 0; list-style: none; display: grid; gap: .5rem; color: var(--mist); border-top: 1px solid var(--grid); padding-top: 1.5rem; }
+.rights b { color: var(--moon); font-weight: 600; }
+footer.wrap { color: var(--mist); font-size: .9rem; padding-top: 4rem; padding-bottom: 2rem; }
+
+/* The bar at the bottom of the app, here the way through the page. */
+.tabs { position: fixed; inset: auto 0 0; z-index: 1; display: flex; justify-content: center; background: #0a1322; border-top: 1px solid var(--grid); padding: .45rem .5rem calc(.45rem + env(safe-area-inset-bottom)); }
+.tabs a { flex: 0 1 8rem; display: grid; justify-items: center; gap: .15rem; color: var(--mist); text-decoration: none; font-size: .8rem; }
+.tabs svg { width: 3.6rem; height: 1.9rem; padding: .25rem 0; border-radius: 99px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.tabs a:hover, .tabs a[aria-current] { color: var(--moon); }
+.tabs a[aria-current] svg { background: var(--tab); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="sea"><img src="img/banner.webp" width="2048" height="1000" alt="NyxShark: ein Hai unter der Wasserlinie, darüber der Mond"></header>
+<main>
+<div class="wrap start">
+<div>
+<h1>Der Hai, der in der Nacht jagt</h1>
+<p class="lead">NyxShark zeigt dir, was in deinem Netz los ist: wer da ist, was über die Leitung geht, wo es hakt und warum. Netzwerk-Werkzeuge für Android, ohne Root, ohne Werbung, ohne Konto.</p>
+</div>
+<div class="install" id="installieren">
+<div>
+<h2>Mit F-Droid installieren</h2>
+<p>Öffne diese Seite auf dem Handy mit installiertem <a href="https://f-droid.org/">F-Droid</a> und tippe auf den Knopf. Neue Versionen meldet F-Droid danach von selbst. Ab Android 13.</p>
+<p><a class="button" href="fdroidrepos://o0ro.github.io/nyxshark/repo?fingerprint=ED0B16DA272F921FDFA7CDE15FA0DA5AB52B9AA7886F794B0E7E133E3FD49D2F">In F-Droid hinzufügen</a></p>
+<p>Oder trag die Adresse in F-Droid unter Einstellungen → Paketquellen ein:</p>
+<code>https://o0ro.github.io/nyxshark/repo?fingerprint=ED0B16DA272F921FDFA7CDE15FA0DA5AB52B9AA7886F794B0E7E133E3FD49D2F</code>
+</div>
+<figure class="qr"><img src="repo/index.png" width="490" height="490" alt="QR-Code mit der Adresse der Paketquelle"><figcaption>Am Rechner? Scanne den Code mit dem Handy.</figcaption></figure>
+</div>
+</div>
+<section id="monitor"><h2>Monitor</h2><p class="intro">Die Startseite: auf einen Blick sehen, ob alles läuft.</p><div class="single"><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Ansichten"><figure><img src="img/monitor.webp" width="540" height="1199" loading="lazy" alt="Startseite mit Bandbreite und Verbindungsqualität"><figcaption>Startseite mit Bandbreite und Verbindungsqualität</figcaption></figure></div><dl><div><dt>Status</dt><dd>Internet erreichbar oder nicht, VPN, privates DNS und Datenvolumen, dazu WLAN-Details und der Verlauf der Verbindungswechsel.</dd></div><div><dt>Bandbreite</dt><dd>Download und Upload live als Kurve. Auf Wunsch stehen sie als Symbol in der Statusleiste, in jeder App sichtbar.</dd></div><div><dt>Verbindungsqualität</dt><dd>Antwortzeit und Verlust zum Router und zum DNS-Server, mit einem Urteil in Klartext.</dd></div><div><dt>Speedtest</dt><dd>Download, Upload und Latenz gegen Cloudflare oder einen LibreSpeed-Server. Misst auch die Latenz unter Last (Bufferbloat) und benotet sie von A+ bis F. Die letzten 200 Ergebnisse bleiben auf dem Handy, mit Vergleich nach Netz und Tageszeit.</dd></div></dl></div></section><section id="pakete"><h2>Pakete</h2><p class="intro">Mitlesen, was dein Handy sendet und empfängt. Der Verkehr läuft dafür über ein VPN, das nur auf dem Handy selbst existiert.</p><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Ansichten"><figure><img src="img/packets.webp" width="540" height="1199" loading="lazy" alt="Mitschnitt mit App, Protokoll und Warnung bei unverschlüsselten Daten"><figcaption>Mitschnitt mit App, Protokoll und Warnung bei unverschlüsselten Daten</figcaption></figure><figure><img src="img/packets_apps.webp" width="540" height="1199" loading="lazy" alt="Welche App mit welchen Servern spricht"><figcaption>Welche App mit welchen Servern spricht</figcaption></figure><figure><img src="img/packets_statistics.webp" width="540" height="1199" loading="lazy" alt="Statistik mit Problemen in Klartext"><figcaption>Statistik mit Problemen in Klartext</figcaption></figure><figure><img src="img/conversation.webp" width="540" height="1199" loading="lazy" alt="Eine ganze Verbindung als Text"><figcaption>Eine ganze Verbindung als Text</figcaption></figure></div><dl><div><dt>Mitschnitt</dt><dd>Alle Pakete mit App-Namen, Filter und Details bis aufs Byte. Pakete lassen sich markieren und mit Notizen versehen.</dd></div><div><dt>Verbindungen und Apps</dt><dd>Ganze Verbindungen als Text oder Hex lesen und sehen, welche App mit wem spricht.</dd></div><div><dt>Statistik</dt><dd>Protokolle, Verkehr über die Zeit und größte Gesprächspartner. Probleme stehen in Klartext da, etwa unbeantwortete Verbindungen oder langsame Server, mit Sprung zu den Paketen.</dd></div><div><dt>Eingrenzen</dt><dd>Nur bestimmte Apps oder Server aufzeichnen.</dd></div><div><dt>PCAP</dt><dd>Als pcap für Wireshark speichern, fremde Mitschnitte (pcap und pcapng) öffnen und auswerten.</dd></div></dl></section><section id="werkzeuge"><h2>Werkzeuge</h2><p class="intro">Für alles, was du gezielt wissen willst. Viele Ergebnisse lassen sich als Markdown, HTML oder JSON speichern und teilen.</p><h3>Mein Netz</h3><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Mein Netz"><figure><img src="img/diagnose.webp" width="540" height="1199" loading="lazy" alt="Was ist kaputt? nennt den Schuldigen"><figcaption>Was ist kaputt? nennt den Schuldigen</figcaption></figure><figure><img src="img/devices.webp" width="540" height="1199" loading="lazy" alt="Geräte im Netz mit Name, Modell und Diensten"><figcaption>Geräte im Netz mit Name, Modell und Diensten</figcaption></figure><figure><img src="img/fritz.webp" width="540" height="1199" loading="lazy" alt="FRITZ!Box: Auffälliges zuerst"><figcaption>FRITZ!Box: Auffälliges zuerst</figcaption></figure><figure><img src="img/line.webp" width="540" height="1199" loading="lazy" alt="Internetanschluss: NAT, CGNAT und Erreichbarkeit"><figcaption>Internetanschluss: NAT, CGNAT und Erreichbarkeit</figcaption></figure><figure><img src="img/layout.webp" width="540" height="1199" loading="lazy" alt="Netzaufbau: Router, Access Point und Switches"><figcaption>Netzaufbau: Router, Access Point und Switches</figcaption></figure><figure><img src="img/roaming.webp" width="540" height="1199" loading="lazy" alt="Roaming-Test beim Gehen"><figcaption>Roaming-Test beim Gehen</figcaption></figure></div><dl><div><dt>Was ist kaputt?</dt><dd>Ein Tipp prüft WLAN, Router, DNS, Internet, Anmeldeseite, IPv6, Verlust und MTU, nennt den wahrscheinlichen Schuldigen und was du versuchen kannst.</dd></div><div><dt>Geräte im Netz</dt><dd>Findet Geräte per Ping, TCP, mDNS und UPnP, mit Name, Modell, Hersteller und Diensten. Zeigt, was seit dem letzten Scan neu ist oder fehlt.</dd></div><div><dt>Netzaufbau</dt><dd>Router, Access Point und Switches (MikroTik, Ubiquiti, Netgear, SNMP) und welches Gerät an welchem Port hängt.</dd></div><div><dt>Internetanschluss</dt><dd>Öffentliche Adresse, NAT, CGNAT, DS-Lite und ob du von außen erreichbar wärst. Ab Version 0.32 erkennt es auch einen zweiten Router, sagt, was bei „unbekannt“ hilft, und verdeckt Adressen für Screenshots.</dd></div><div><dt>FRITZ!Box <small>ab 0.32</small></dt><dd>Liest über TR-064 Internetzustand, DSL-Werte, Auslastung, Portfreigaben, WLAN und Ereignisse und nennt, was auffällt. Ändert nichts an der Box.</dd></div><div><dt>Roaming-Test</dt><dd>Pingt beim Gehen zehnmal pro Sekunde und zeigt jeden Wechsel des Access Points: Signal davor und danach, verlorene Pings und ob man es im Gespräch merkt.</dd></div><div><dt>iperf</dt><dd>Misst das Tempo zwischen zwei Geräten, als Client oder Server, für iperf2 und iperf3, mit TCP und UDP.</dd></div><div><dt>Wake-on-LAN</dt><dd>Weckt Rechner im lokalen Netz und sagt, wann sie wach sind.</dd></div></dl><h3>Ziel prüfen</h3><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Ziel prüfen"><figure><img src="img/ports.webp" width="540" height="1199" loading="lazy" alt="Port-Scan mit Programm und Version"><figcaption>Port-Scan mit Programm und Version</figcaption></figure><figure><img src="img/trace_live.webp" width="540" height="1199" loading="lazy" alt="Traceroute, die weitermisst"><figcaption>Traceroute, die weitermisst</figcaption></figure><figure><img src="img/ping.webp" width="540" height="1199" loading="lazy" alt="Dauerping mit Verlust und Jitter"><figcaption>Dauerping mit Verlust und Jitter</figcaption></figure><figure><img src="img/mtu.webp" width="540" height="1199" loading="lazy" alt="MTU-Test mit Einstellung für WireGuard"><figcaption>MTU-Test mit Einstellung für WireGuard</figcaption></figure><figure><img src="img/profile.webp" width="540" height="1199" loading="lazy" alt="Scan-Profil für eine Webseite"><figcaption>Scan-Profil für eine Webseite</figcaption></figure></div><dl><div><dt>Port-Scan</dt><dd>Offene TCP- und UDP-Ports und was dahinter läuft, mit Programm, Version und System. Auf Wunsch mit Hinweisen auf bekannte Schwachstellen aus der NVD.</dd></div><div><dt>Ping</dt><dd>Läuft, bis du ihn stoppst, mit Verlust, Jitter und Verlauf, für IPv4 und IPv6.</dd></div><div><dt>Traceroute</dt><dd>Die Router auf dem Weg zum Ziel, auf Wunsch dauerhaft wie mtr. Sagt dazu, wenn Verlust in der Mitte harmlos ist, und schlägt auf Tipp die Betreiber nach.</dd></div><div><dt>MTU-Test</dt><dd>Das größte Paket, das ungeteilt durchkommt, mit Einordnung und passender Einstellung für WireGuard.</dd></div><div><dt>Scan-Profile</dt><dd>Mehrere Prüfungen mit einem Tipp, für Webseite, Domain oder Gerät.</dd></div></dl><h3>Web und DNS</h3><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Web und DNS"><figure><img src="img/flow.webp" width="540" height="1199" loading="lazy" alt="Verbindung erklärt, Schritt für Schritt"><figcaption>Verbindung erklärt, Schritt für Schritt</figcaption></figure><figure><img src="img/flow_compare.webp" width="540" height="1199" loading="lazy" alt="HTTP/1.1 und HTTP/2 im Vergleich"><figcaption>HTTP/1.1 und HTTP/2 im Vergleich</figcaption></figure><figure><img src="img/http_grade.webp" width="540" height="1199" loading="lazy" alt="HTTP-Prüfer mit Sicherheitsnote"><figcaption>HTTP-Prüfer mit Sicherheitsnote</figcaption></figure><figure><img src="img/tls.webp" width="540" height="1199" loading="lazy" alt="TLS-Prüfer"><figcaption>TLS-Prüfer</figcaption></figure><figure><img src="img/dns.webp" width="540" height="1199" loading="lazy" alt="DNS-Analyse mit Auffälligkeiten"><figcaption>DNS-Analyse mit Auffälligkeiten</figcaption></figure><figure><img src="img/dns_compare.webp" width="540" height="1199" loading="lazy" alt="DNS-Server im Vergleich"><figcaption>DNS-Server im Vergleich</figcaption></figure><figure><img src="img/request.webp" width="540" height="1199" loading="lazy" alt="Eigene HTTP-Anfragen"><figcaption>Eigene HTTP-Anfragen</figcaption></figure><figure><img src="img/mqtt.webp" width="540" height="1199" loading="lazy" alt="MQTT-Client"><figcaption>MQTT-Client</figcaption></figure></div><dl><div><dt>Verbindung erklärt</dt><dd>Ein Aufruf als Ablauf: wer wann wen fragt, was über die Leitung geht und ab wann verschlüsselt ist, mit erklärten Fachbegriffen. HTTP/1.1, HTTP/2 und HTTP/3 lassen sich nebeneinander vergleichen.</dd></div><div><dt>DNS-Analyse</dt><dd>Einträge, Zonentransfer, Subdomains und Hinweise zu SPF, DMARC, CAA und DNSSEC. Auf Wunsch Domain-Info und Subdomains aus Zertifikaten.</dd></div><div><dt>DNS-Vergleich</dt><dd>Dieselbe Frage an dein Netz, Cloudflare, Google, Quad9 und AdGuard, unverschlüsselt, über TLS und über HTTPS, mit Zeiten und Abweichungen.</dd></div><div><dt>TLS-Prüfer</dt><dd>Zertifikat, Ablauf, TLS-Versionen und die Kette Schritt für Schritt erklärt. Listet auf Knopfdruck die Verschlüsselungsverfahren auf und prüft auch Mailserver.</dd></div><div><dt>HTTP-Prüfer</dt><dd>Weiterleitungen, Header, Antwortzeiten, Sicherheitsnote und erkannte Technik.</dd></div><div><dt>Anfragen</dt><dd>Eigene HTTP-Anfragen senden, speichern und vergleichen, mit Variablen und curl zum Einfügen und Kopieren.</dd></div><div><dt>MQTT-Client</dt><dd>Themen abonnieren, Nachrichten als Text, JSON oder Hex lesen und senden, mit und ohne TLS.</dd></div></dl><h3>Helfer</h3><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Helfer"><figure><img src="img/decoder_qr.webp" width="540" height="1199" loading="lazy" alt="Decoder mit QR-Code fürs WLAN"><figcaption>Decoder mit QR-Code fürs WLAN</figcaption></figure><figure><img src="img/subnet.webp" width="540" height="1199" loading="lazy" alt="Subnetz-Rechner"><figcaption>Subnetz-Rechner</figcaption></figure><figure><img src="img/backup.webp" width="540" height="1199" loading="lazy" alt="Sicherung in eine Datei"><figcaption>Sicherung in eine Datei</figcaption></figure></div><dl><div><dt>Decoder</dt><dd>Base64, URL, Hex, JWT, Hashes, Zeitstempel, Zertifikate und QR-Codes. Alles offline.</dd></div><div><dt>Subnetz-Rechner</dt><dd>Netz, Maske, Hostbereich und Aufteilung, für IPv4 und IPv6.</dd></div><div><dt>Sicherung</dt><dd>Einstellungen, Anfragen, Scan-Verlauf, Speedtests und Karten in einer Datei sichern und wieder einspielen. Zugangsdaten sind nie dabei.</dd></div></dl></section><section id="funk"><h2>Funk</h2><p class="intro">WLAN, Mobilfunk und Bluetooth in deiner Umgebung.</p><div class="shots" tabindex="0" role="group" aria-label="Screenshots: Ansichten"><figure><img src="img/map.webp" width="540" height="1199" loading="lazy" alt="Karte der WLAN-Abdeckung auf dem Grundriss"><figcaption>Karte der WLAN-Abdeckung auf dem Grundriss</figcaption></figure><figure><img src="img/map_ap.webp" width="540" height="1199" loading="lazy" alt="Welcher Access Point wo der stärkste ist"><figcaption>Welcher Access Point wo der stärkste ist</figcaption></figure><figure><img src="img/wifi.webp" width="540" height="1199" loading="lazy" alt="WLAN-Scan"><figcaption>WLAN-Scan</figcaption></figure><figure><img src="img/channels.webp" width="540" height="1199" loading="lazy" alt="Kanäle mit Empfehlung"><figcaption>Kanäle mit Empfehlung</figcaption></figure><figure><img src="img/cells.webp" width="540" height="1199" loading="lazy" alt="Mobilfunkzellen"><figcaption>Mobilfunkzellen</figcaption></figure><figure><img src="img/bluetooth.webp" width="540" height="1199" loading="lazy" alt="Bluetooth in der Nähe"><figcaption>Bluetooth in der Nähe</figcaption></figure></div><dl><div><dt>WLAN</dt><dd>Alle Netze in Reichweite mit Signal, Kanal, Sicherheit, Standard und geschätzter Entfernung.</dd></div><div><dt>Kanäle</dt><dd>Wer auf welchem Kanal funkt und welcher für dich der beste ist.</dd></div><div><dt>Karte</dt><dd>Signal, Access Points, Datenrate und Störabstand auf deinem Grundriss. Beim Rundgang entstehen die Messpunkte von selbst; Wände und Access Points machen die Karte genauer.</dd></div><div><dt>Mobilfunk</dt><dd>Genutzte Zellen mit Band, Signal und Zellen-ID, für 4G und 5G.</dd></div><div><dt>Bluetooth</dt><dd>Hört eine Minute lang auf Geräte in der Nähe, mit Name, Hersteller, Signal und Beacons. Verbindet sich nie und speichert nichts.</dd></div></dl></section>
+<section id="datenschutz"><h2>Datenschutz und Berechtigungen</h2><p class="intro">Keine Werbung, kein Tracking. Die App fragt nach Berechtigungen erst, wenn du sie brauchst.</p>
+<dl style="margin-top:1.5rem"><div><dt>Zugangsdaten bleiben flüchtig</dt><dd>Kennwörter für FRITZ!Box, Switches und MQTT stehen nur im Speicher und sind weg, sobald die App beendet ist.</dd></div><div><dt>Nachschlagen nur auf Tipp</dt><dd>Verzeichnisse wie crt.sh, die NVD oder Team Cymru fragt die App erst, wenn du es auslöst.</dd></div><div><dt>Nur eigene Netze prüfen</dt><dd>Scanne nur Geräte und Server, die dir gehören oder für die du eine Erlaubnis hast.</dd></div></dl><ul class="rights"><li><b>Lokales Netz</b>: ohne sie sperrt Android ab Version 17 den Zugriff auf Geräte im Heimnetz</li><li><b>Standort</b>: verlangt Android für WLAN-Scan und Mobilfunkzellen</li><li><b>Geräte in der Nähe</b>: nur für die Bluetooth-Ansicht</li><li><b>Benachrichtigungen</b>: für die Bandbreite in der Statusleiste</li><li><b>VPN</b>: nur für den Mitschnitt, und nur auf dem Handy selbst</li></ul></section>
+</main>
+<footer class="wrap">Alle Screenshots zeigen erfundene Daten. <a href="https://github.com/o0ro/nyxshark">NyxShark auf GitHub</a></footer>
+<nav class="tabs" aria-label="Bereiche der App"><a href="#monitor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3,12 H7 L10,5 L14,19 L17,12 H21"/></svg><span>Monitor</span></a><a href="#pakete"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4,6 L20,6 M4,12 L20,12 M4,18 L14,18"/></svg><span>Pakete</span></a><a href="#werkzeuge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4,7 L20,7 M4,17 L20,17 M9,4 L9,10 M15,14 L15,20"/></svg><span>Werkzeuge</span></a><a href="#funk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3,9.5 C8,4.5 16,4.5 21,9.5 M6.5,13.5 C9.5,10.5 14.5,10.5 17.5,13.5 M12,17.8 h0.01"/></svg><span>Funk</span></a></nav>
+<script>
+// Marks the part of the page that is being read, as the app does with its tabs.
+const tabs = [...document.querySelectorAll(".tabs a")];
+const sections = tabs.map(tab => document.querySelector(tab.hash));
+function mark() {
+  const middle = innerHeight / 2;
+  sections.forEach((section, i) => {
+    const box = section.getBoundingClientRect();
+    if (box.top <= middle && box.bottom > middle) tabs[i].setAttribute("aria-current", "true"); else tabs[i].removeAttribute("aria-current");
+  });
+}
+addEventListener("scroll", mark, { passive: true });
+addEventListener("resize", mark);
+mark();
+</script>
+</body>
+</html>
