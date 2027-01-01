@@ -1,0 +1,8 @@
+* Neu: „Was ist kaputt?“, Internetanschluss, Roaming-Test, Bluetooth, MQTT und Sicherung
+* Verbindung erklärt: HTTP/2, HTTP/3 und Vergleich
+* Speedtest: Latenz unter Last
+* Traceroute: Dauerlauf, Betreiber der Router
+* Pakete: Statistik mit Problemen
+* TLS: Verfahren, Zertifikatskette, STARTTLS
+* Anfragen: Sammlungen, Variablen, curl
+* Decoder: Hashes, Zeitstempel, Zertifikate, QR-Codes

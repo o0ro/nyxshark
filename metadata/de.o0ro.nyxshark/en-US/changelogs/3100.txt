@@ -1,0 +1,8 @@
+* New: What is broken?, internet connection, roaming test, Bluetooth, MQTT and backup
+* Connection explained: HTTP/2, HTTP/3 and comparison
+* Speed test: latency under load
+* Traceroute: keeps running, operators of the routers
+* Packets: statistics with problems
+* TLS: cipher suites, certificate chain, STARTTLS
+* Requests: collections, variables, curl
+* Decoder: hashes, timestamps, certificates, QR codes
